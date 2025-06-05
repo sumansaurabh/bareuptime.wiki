@@ -5,7 +5,7 @@ Why are synthetic monitoring tools so ridiculously priced?
 All we really need is a system that does two things:
 
 1. Is my website up?
-2. Can it notify me immediately - on Android, iOS, Discord, Slack, or email - when it’s not?
+2. Can it notify me immediately - on Android, iOS, Discord, Slack, or email?
 
 That’s it.
 We don’t need fancy dashboards. We don’t need animated graphs.
