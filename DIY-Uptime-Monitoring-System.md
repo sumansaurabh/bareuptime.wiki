@@ -1,5 +1,7 @@
 <h2>DIY Uptime Monitoring System</h2>
 
+[www.baretime.co](https://bareuptime.co/)
+
 <p>Why are synthetic monitoring tools so ridiculously priced?</p>
 
 <p>
